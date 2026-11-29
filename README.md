@@ -12,6 +12,18 @@
 
 This repository contains the neutral doctrinal formalization of the SSA-E + A2 + Dual Web framework, extended by Q-Layer (response legitimacy) and SSA-E-R (restitution proportionality, RFC).
 
+## Related research publication / Publication de recherche associée
+
+**Book DOI / DOI du livre** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+**EN.** The monograph develops a broader synthesis of source authority, response conditions, governed context and action admission. The doctrinal foundations and tagged releases documented here retain their own source identity and citation rules.
+
+**FR.** La monographie propose une synthèse plus large de l’autorité des sources, des conditions de réponse, du contexte gouverné et de l’admission d’actions. Les fondements doctrinaux et les versions étiquetées documentés ici conservent leur identité de source et leurs règles de citation.
+
+Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
+
 ## What this is
 
 - A defined, versioned conceptual framework for semantic and interpretive governance in machine-read environments, including proposed context-of-necessity and semantic-boundary extensions.
