@@ -120,3 +120,7 @@ Q-Layer does not:
 It defines a normative legitimacy discipline for machine-interpreted environments.
 
 ---
+
+## Conceptual order and authorization
+
+**Two distinct relations.** The conceptual order SSA-E → EAC → A2 → Q-Layer locates functions and their doctrinal dependencies. The authorization condition is different: Q-Layer must authorize a response before A2 amplifies it. Position in the conceptual order therefore does not specify an execution timeline. This distinction adds neither a double pass nor an orchestration algorithm. SSA-E-R adapts the restitution of an authorized response; Layer 3 separately governs action authority.

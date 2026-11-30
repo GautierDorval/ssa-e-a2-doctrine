@@ -94,3 +94,9 @@ as defined by Q-Layer.
 - A2 may route or observe only after authorization, and must remain strictly non-transactional.
 
 SSA-E-R is subordinate to Q-Layer and bounded by the same non-transactional constraints.
+
+## Component identity
+
+The component version is **0.1 (RFC)**. A package version or a document formalization
+date does not stabilize this component. This clarification records the author's
+decision of 2026-11-30; it changes neither Q-Layer authorization nor restitution rules.

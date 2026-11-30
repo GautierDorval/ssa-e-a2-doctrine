@@ -7,6 +7,13 @@ This changelog documents doctrinal evolution (conceptual changes), not performan
 Status: v1.4.0 is the current unreleased source snapshot. It has no matching
 tag or GitHub release; v1.3.1 remains the latest tagged release.
 
+- Harmonisation preparation (2026-11-30): corrected the CFF preferred citation
+  to the supported bibliographic type `report`, keeping the root resource type,
+  rights and unreleased version unchanged. Replaced six unavailable v1.4.0
+  links with the existing immutable source revision containing those objects.
+  Distinguished package, component, document and schema versions. No tag,
+  release, DOI, module stabilization or historical edition was created.
+
 - Added CCL (Causal Context Layer) as a proposed core doctrinal layer.
 - Added semantic-boundary as a proposed boundary layer for proximity-risk and false-neighbor declarations.
 - Added proposed patterns for false neighbors, proximity vs causality, consequence vs guarantee, and causal internal mesh.

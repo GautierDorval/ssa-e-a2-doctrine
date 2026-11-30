@@ -13,6 +13,7 @@ type: dataset
 authors:
   - family-names: "Dorval"
     given-names: "Gautier"
+    orcid: "https://orcid.org/0009-0000-2056-3271"
 
 repository-code: "https://github.com/GautierDorval/ssa-e-a2-doctrine"
 url: "https://github.com/GautierDorval/ssa-e-a2-doctrine"
@@ -39,11 +40,13 @@ keywords:
   - "causal relevance"
 
 preferred-citation:
-  type: dataset
+  # Bibliographic reference to the doctrinal report, not the root CFF resource type.
+  type: report
   title: "SSA-E + A2 + Dual Web doctrine — doctrinal foundations (machine-first)"
   authors:
     - family-names: "Dorval"
       given-names: "Gautier"
+      orcid: "https://orcid.org/0009-0000-2056-3271"
   year: 2026
   version: "v1.4.0-unreleased-snapshot"
   url: "https://github.com/GautierDorval/ssa-e-a2-doctrine"
