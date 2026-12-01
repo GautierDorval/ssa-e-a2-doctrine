@@ -4,6 +4,21 @@
 
 Versions reflect doctrinal evolution, not performance changes.
 
+Package, component, document and schema versions identify different objects.
+The unreleased v1.4.0 package does not stabilize the proposed or RFC modules it
+contains. CCL remains proposed and SSA-E-R remains RFC until an explicit
+component decision supersedes those qualifications.
+
+For an immutable citation, identify the available package release or source
+commit, component name and declared component version, file/section, and rule
+identifier where one exists. A future archival edition may add its own edition
+DOI; no DOI is assigned to this repository here. The associated monograph's DOI
+identifies that book, not this source package.
+
+The six proposed-module and pattern links in the current JSON-LD graph are
+pinned to existing source commit `59558bd76239f1a61c9903380424eb71bc86bfdc`.
+That commit is an unreleased source state, not a v1.4.0 tag or release.
+
 ## Backward compatibility
 
 New versions must not contradict prior definitions without an explicit deprecation note.
