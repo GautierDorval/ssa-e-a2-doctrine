@@ -72,7 +72,7 @@ Stable explanatory resources are then published to define the primary non-transa
 Controlled root-level context files are added to constrain scope, define boundaries, and enable verification and anti-hallucination constraints. Dual Web complements SSA-E, but does not override it.
 
 3) Q-Layer (response authorization)  
-Response authorization rules are introduced to govern the act of producing an answer. This layer validates whether the conditions required to respond are satisfied (scope, source sufficiency, and non-transactional constraints). If conditions are not satisfied, legitimate non-response (authoritative silence) is required.
+Response authorization rules are introduced to govern the act of producing an answer. This layer validates whether the conditions required to respond are satisfied (scope, source sufficiency, and non-transactional constraints). If conditions are not satisfied, the correct output is a targeted request for clarification or legitimate non-response (authoritative silence), according to the detailed legitimacy conditions.
 
 3.5) SSA-E-R (RFC) (restitution proportionality)  
 A restitution proportionality module may be introduced to govern the depth and form of an already-legitimate answer.  

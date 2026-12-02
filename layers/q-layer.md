@@ -19,7 +19,7 @@ Q-Layer is the rule set that validates the legitimacy conditions required for pr
 It introduces a precondition discipline:
 - responding is not the default state,
 - a response is valid only if legitimacy conditions are satisfied,
-- otherwise, legitimate non-response (authoritative silence) is required.
+- otherwise, the correct output is a targeted request for clarification or legitimate non-response (authoritative silence), according to the detailed legitimacy conditions.
 
 Q-Layer may emit only three classes of outputs:
 - a permitted answer (bounded and non-transactional),
