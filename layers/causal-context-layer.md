@@ -24,7 +24,7 @@ CCL exists because subject classification alone is not enough for machine interp
 
 CCL is proposed as an additive layer between Dual Web context and Q-Layer response authorization.
 
-Observed stack position:
+Illustrative functional placement:
 
 1. Structured data grounding anchors entity identity and page roles.
 2. SSA-E explains canonical doctrine.
@@ -35,6 +35,8 @@ Observed stack position:
 7. A2 routes, amplifies within constraints, and observes drift.
 
 CCL does not override Q-Layer. If causal context is missing, ambiguous, or insufficient, Q-Layer may require clarification or legitimate non-response.
+
+This list distinguishes the role of CCL as context for authorization from the illustrative deployment sequence in `../doctrine.md`. It does not prescribe a mandatory runtime sequence or an additional Q-Layer pass.
 
 ## Causal chain
 
