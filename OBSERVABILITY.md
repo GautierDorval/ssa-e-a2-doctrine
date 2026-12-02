@@ -27,7 +27,7 @@ but it does not define correctness, truth, or compliance.
 Within this doctrine, observability refers to:
 
 - the ability to describe how interpretive surfaces were accessed,
-- the ability to trace whether the Q-Layer outcome was a permitted answer, a targeted request for clarification, or a legitimate non-response,
+- the ability to trace whether the Q-Layer outcome was a permitted answer (including a bounded answer), a targeted request for clarification, or a legitimate non-response,
 - the ability to detect drift between declared constraints and observed behavior.
 
 Observability is descriptive, not prescriptive.

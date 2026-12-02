@@ -84,7 +84,7 @@ Q-Layer requires that non-actions are interpretable.
 
 Within the Q-Layer, **targeted clarification** and **legitimate non-response** are first-class outcomes.
 
-When an answer is not authorized and clarification or legitimate non-response is produced, an implementation:
+When an answer is not authorized and clarification or legitimate non-response is produced, or when a permitted answer is bounded, an implementation:
 
 - MUST NOT fabricate completion,
 - MUST NOT silently replace absence with plausibility,
