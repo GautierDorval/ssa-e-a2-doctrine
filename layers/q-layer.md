@@ -19,7 +19,7 @@ Q-Layer is the rule set that validates the legitimacy conditions required for pr
 It introduces a precondition discipline:
 - responding is not the default state,
 - a response is valid only if legitimacy conditions are satisfied,
-- otherwise, legitimate non-response (authoritative silence) is required.
+- otherwise, the correct output is a targeted request for clarification or legitimate non-response (authoritative silence), according to the detailed legitimacy conditions.
 
 Q-Layer may emit only three classes of outputs:
 - a permitted answer (bounded and non-transactional),
@@ -82,9 +82,9 @@ Non-response is not a refusal. It is a validated outcome of the legitimacy layer
 ## Traceability of non-actions
 Q-Layer requires that non-actions are interpretable.
 
-Within the Q-Layer, **non-response** and **refusal** are first-class outcomes.
+Within the Q-Layer, **targeted clarification** and **legitimate non-response** are first-class outcomes.
 
-When a response is suspended, downgraded, or refused, an implementation:
+When an answer is not authorized and clarification or legitimate non-response is produced, or when a permitted answer is bounded, an implementation:
 
 - MUST NOT fabricate completion,
 - MUST NOT silently replace absence with plausibility,
@@ -122,5 +122,7 @@ It defines a normative legitimacy discipline for machine-interpreted environment
 ---
 
 ## Conceptual order and authorization
+
+Terminology in this section: EAC means [External Authority Control](https://gautierdorval.com/en/definitions/external-authority-control/). Layer 3 refers to Authority governance in the parent Interpretive Governance standard, not to the local source-precedence level numbered Layer 3 in `patterns/source-hierarchy.md`. These external references do not introduce additional module specifications into this repository.
 
 **Two distinct relations.** The conceptual order SSA-E → EAC → A2 → Q-Layer locates functions and their doctrinal dependencies. The authorization condition is different: Q-Layer must authorize a response before A2 amplifies it. Position in the conceptual order therefore does not specify an execution timeline. This distinction adds neither a double pass nor an orchestration algorithm. SSA-E-R adapts the restitution of an authorized response; Layer 3 separately governs action authority.

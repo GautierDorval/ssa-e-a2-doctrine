@@ -103,5 +103,3 @@ Implementers are responsible for ensuring that:
 - schema types accurately reflect page roles,
 - mappings remain consistent over time,
 - schema assertions do not drift as content evolves.
-
-Incorrect mapping increases interpretation c

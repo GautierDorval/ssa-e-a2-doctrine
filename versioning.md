@@ -5,7 +5,7 @@
 Versions reflect doctrinal evolution, not performance changes.
 
 Package, component, document and schema versions identify different objects.
-The unreleased v1.4.0 package does not stabilize the proposed or RFC modules it
+The v1.4.0 package does not stabilize the proposed or RFC modules it
 contains. CCL remains proposed and SSA-E-R remains RFC until an explicit
 component decision supersedes those qualifications.
 
@@ -15,9 +15,11 @@ identifier where one exists. A future archival edition may add its own edition
 DOI; no DOI is assigned to this repository here. The associated monograph's DOI
 identifies that book, not this source package.
 
-The six proposed-module and pattern links in the current JSON-LD graph are
-pinned to existing source commit `59558bd76239f1a61c9903380424eb71bc86bfdc`.
-That commit is an unreleased source state, not a v1.4.0 tag or release.
+The 41 source-document URLs in the v1.4.0 JSON-LD graph target the v1.4.0 tag
+of this repository. They identify the corresponding package files without
+changing their stable `@id` values. Historical release links and external
+dependencies retain their own explicit version or revision references.
+Canonical repository links continue to identify the maintained source.
 
 ## Backward compatibility
 

@@ -2,10 +2,25 @@
 
 This changelog documents doctrinal evolution (conceptual changes), not performance changes.
 
-## Unreleased (v1.4.0 snapshot)
+## v1.4.0
 
-Status: v1.4.0 is the current unreleased source snapshot. It has no matching
-tag or GitHub release; v1.3.1 remains the latest tagged release.
+Package v1.4.0 includes proposed CCL and semantic-boundary modules and SSA-E-R
+0.1 (RFC). Package versioning does not imply component stabilization.
+
+- Release preparation (2026-12-02): aligned package metadata and release-specific
+  document URLs with v1.4.0 while preserving historical references and component
+  qualifications. Aligned observability terminology with the Q-Layer output
+  classes and made the deployment sequence consistently illustrative.
+
+- Pre-release source clarification (2026-12-02): qualified the local source-hierarchy
+  numbering and external EAC / Layer 3 references; distinguished CCL functional
+  placement from deployment order; aligned Q-Layer traceability wording with its
+  existing output classes; repaired three dependency links to their homonymous
+  objects at a fixed parent revision; removed an incomplete editorial fragment;
+  and updated a related-work citation with a versioned primary source and the
+  conference proceedings record. Neutralized the wording of an earlier
+  author-requested removal entry. This clarification did not change versions,
+  maturities, normative rules or licenses and did not create a release.
 
 - Harmonisation preparation (2026-11-30): corrected the CFF preferred citation
   to the supported bibliographic type `report`, keeping the root resource type,
@@ -13,6 +28,9 @@ tag or GitHub release; v1.3.1 remains the latest tagged release.
   links with the existing immutable source revision containing those objects.
   Distinguished package, component, document and schema versions. No tag,
   release, DOI, module stabilization or historical edition was created.
+  Clarified conceptual order versus response authorization in doctrine.md
+  and layers/q-layer.md, and recorded SSA-E-R component identity as 0.1 RFC
+  without changing its authorization or restitution rules.
 
 - Added CCL (Causal Context Layer) as a proposed core doctrinal layer.
 - Added semantic-boundary as a proposed boundary layer for proximity-risk and false-neighbor declarations.
@@ -21,7 +39,7 @@ tag or GitHub release; v1.3.1 remains the latest tagged release.
 - Clarified that semantic proximity does not create latent need, causal relevance, or equivalence.
 - Updated terminology, principles, versioning, links, citation metadata, and JSON-LD doctrinal graph.
 - Hardened `scripts/validate_repo.py` with rule identifier uniqueness checks.
-- Removed, at Gautier Dorval's request (2026-11-09), the statements on his origin and residence, the location sentence and the statement that he does not reside in France from the README author section, as in `gautierdorval-identity` v5.1. The canonical identity link is unchanged.
+- Removed biographical details from the README author section at the author's request (2026-11-09). The canonical identity link is unchanged.
 - Clarified source allocation: gautierdorval.com is the author and general doctrinal source (author corpus), this repository remains the source of record for the SSA-E specification, and implementation surfaces apply it without redefining it. In `links.json`, `relationships.canonical_controller` is replaced by `relationships.author_doctrinal_source` and `relationships.specification_source_of_record`. The JSON-LD Person node now lists `https://gautierdorval.com/en/entity/#person` in `sameAs`; its historical `@id` is unchanged.
 - Referenced interpretive fidelity (entry term: reconstruction fidelity) as a concept defined in the author corpus, outside this doctrine: a terminology entry relating it to Q-Layer and SSA-E-R, a "No fidelity guarantee" limitation citing the public fidelity rubric at a fixed revision, an observability boundary between access, retrieval and answer fidelity, a guide pointer in `ECOSYSTEM.md`, and `relationships.related_concepts` in `links.json`. No layer, rule, release version or JSON-LD term changed.
 

@@ -197,11 +197,9 @@ The Interpretive Governance Manifest formalizes these principles into a machine-
 
 ## Versioning
 
-Current source snapshot: v1.4.0 (unreleased; no corresponding tag or GitHub release).
+Latest tagged doctrinal release: v1.4.0.
 
-Latest tagged doctrinal release: v1.3.1.
-
-The current snapshot must not be cited as a tagged v1.4.0 release.
+The v1.4.0 package includes proposed CCL and semantic-boundary modules and SSA-E-R 0.1 (RFC). A package release does not change these component maturity statements.
 
 This repository is mirrored on Codeberg for redundancy and continuity.  
 The GitHub repository remains the canonical reference.

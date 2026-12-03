@@ -70,3 +70,5 @@ Typical files:
 - datasets and graphs
 
 This hierarchy is normative across all implementations.
+
+The numbered Layer 1–4 labels in this file are local source-precedence levels. In particular, Layer 3 here means SSA-E explanatory authority; it is not Authority governance (Layer 3) of the parent Interpretive Governance standard. Source precedence does not grant action authority.

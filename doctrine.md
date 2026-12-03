@@ -52,9 +52,9 @@ This hierarchy separates explanation, verification, legitimacy, and interpretati
 
 ---
 
-## Typical deployment order (observed)
+## Illustrative deployment order
 
-Although this doctrine is non-prescriptive, implementations commonly follow an observed deployment sequence because each layer assumes prior anchoring.
+The numbering in this section describes an illustrative deployment sequence, not a runtime execution order. It does not determine which information a response-authorization decision may use. When CCL is used to inform Q-Layer, its declared causal context is an input to that decision, as described in `layers/causal-context-layer.md`; its later position in this deployment list does not make it a post-authorization permission.
 
 0) Structured data grounding (precondition)  
 A sitewide baseline of schema-based identifiers and relations is established first to anchor canonical entity identity, page roles, and basic topology. Without this grounding, the system lacks stable IDs and relations, increasing ambiguity and drift.  
@@ -72,7 +72,7 @@ Stable explanatory resources are then published to define the primary non-transa
 Controlled root-level context files are added to constrain scope, define boundaries, and enable verification and anti-hallucination constraints. Dual Web complements SSA-E, but does not override it.
 
 3) Q-Layer (response authorization)  
-Response authorization rules are introduced to govern the act of producing an answer. This layer validates whether the conditions required to respond are satisfied (scope, source sufficiency, and non-transactional constraints). If conditions are not satisfied, legitimate non-response (authoritative silence) is required.
+Response authorization rules are introduced to govern the act of producing an answer. This layer validates whether the conditions required to respond are satisfied (scope, source sufficiency, and non-transactional constraints). If conditions are not satisfied, the correct output is a targeted request for clarification or legitimate non-response (authoritative silence), according to the detailed legitimacy conditions.
 
 3.5) SSA-E-R (RFC) (restitution proportionality)  
 A restitution proportionality module may be introduced to govern the depth and form of an already-legitimate answer.  
@@ -223,11 +223,17 @@ See `non-goals.md`.
 
 ## Related work (non-contractual)
 
-Some recent research has reported that semantic calibration may emerge in pretrained (base) large language models when the distribution of semantic answer classes is predictable prior to generation.  
-In particular, the paper *“Trained on Tokens, Calibrated on Concepts”* (under review, ICLR 2026) describes a mechanism by which semantic-level confidence calibration arises as a consequence of autoregressive training with log-loss, provided that the model can estimate its own distribution over semantic equivalence classes before producing an output.  
-The same work further observes that post-training procedures such as instruction-tuning, reinforcement learning from human feedback (RLHF), and chain-of-thought prompting are often associated with degraded semantic calibration, due to a loss of anticipability of the final semantic output.  
+Some recent research has reported that semantic calibration may emerge in pretrained (base) large language models when the distribution of semantic answer classes is predictable prior to generation.
+
+In particular, [*Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs*](https://arxiv.org/abs/2511.04869v1) (Nakkiran et al., 2025, arXiv v1) describes a mechanism by which semantic-level confidence calibration arises as a consequence of autoregressive training with log-loss, provided that the model can estimate its own distribution over semantic equivalence classes before producing an output.
+The same work further observes that post-training procedures such as instruction-tuning, reinforcement learning from human feedback (RLHF), and chain-of-thought prompting are often associated with degraded semantic calibration, due to a loss of anticipability of the final semantic output.
+
+The corresponding [ICLR 2026 proceedings record](https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html) identifies the conference publication. This external research is not an empirical evaluation of the present doctrine.
+
 The present doctrine does not operate at the model or training level. Instead, it operates at the level of the external semantic environment (definitions, scope boundaries, explicit negations, canonical references, and entity relations), with the goal of stabilizing the space of valid interpretations without modifying model weights.
 
 ## Conceptual order and authorization
+
+Terminology in this section: EAC means [External Authority Control](https://gautierdorval.com/en/definitions/external-authority-control/). Layer 3 refers to Authority governance in the parent Interpretive Governance standard, not to the local source-precedence level numbered Layer 3 in `patterns/source-hierarchy.md`. These external references do not introduce additional module specifications into this repository.
 
 **Two distinct relations.** The conceptual order SSA-E → EAC → A2 → Q-Layer locates functions and their doctrinal dependencies. The authorization condition is different: Q-Layer must authorize a response before A2 amplifies it. Position in the conceptual order therefore does not specify an execution timeline. This distinction adds neither a double pass nor an orchestration algorithm. SSA-E-R adapts the restitution of an authorized response; Layer 3 separately governs action authority.
