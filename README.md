@@ -225,3 +225,18 @@ They are **descriptive**, **non-normative**, and do not extend this doctrine.
 
 - Interpretive governance observations  
   https://github.com/semantic-observatory/interpretive-governance-observations
+
+## Archived doctrinal edition and preferred citation
+
+Gautier Dorval published **SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules** on 3 December 2026, version 1.4.0. The edition contains an English report with a French abstract, the exact source archive and verification documentation. The report is a newly prepared editorial companion outside the source commit; it does not add a doctrinal rule.
+
+- [Edition DOI: 10.5281/zenodo.24789241](https://doi.org/10.5281/zenodo.24789241) · [All versions](https://doi.org/10.5281/zenodo.24789240).
+- [Source release v1.4.0](https://github.com/GautierDorval/ssa-e-a2-doctrine/releases/tag/v1.4.0) · [Exact commit `944608145eebdfa8ca5e6f1c6aa7a3c0be777886`](https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/944608145eebdfa8ca5e6f1c6aa7a3c0be777886).
+- [Author presentation and English PDF](https://gautierdorval.com/en/publications/ssa-e-a2-dual-web/) · [Présentation française](https://gautierdorval.com/publications/ssa-e-a2-dual-web/).
+- [BibTeX](docs/publications/zenodo-24789241.bib).
+
+> Dorval, G. (2026). *SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules* (Version 1.4.0) [Report]. Zenodo. https://doi.org/10.5281/zenodo.24789241
+
+The DOI identifies the archival edition including the report. The tag and commit identify the 60 preserved source files. Later bibliographic maintenance on this branch does not move the tag or change those archived files. The root CFF still describes the source dataset; `preferred-citation` describes the editorial report, whose editorial sources are not this repository.
+
+CCL and semantic-boundary remain proposed; SSA-E-R remains 0.1 (RFC). The report and original documentation use CC BY-NC-SA 4.0. Publication and file integrity establish neither external enforcement nor empirical effectiveness. The [interpretive governance monograph](https://doi.org/10.5281/zenodo.24422492) remains a distinct related work.
