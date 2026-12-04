@@ -2,7 +2,9 @@ cff-version: 1.2.0
 
 message: >
   If you reference the SSA-E + A2 + Dual Web doctrine (including the Q-Layer and SSA-E-R),
-  please cite this repository. Interpretive Governance is the parent normative standard;
+  please cite the published edition in preferred-citation and identify the source
+  commit or tag when referring to source files. The report is a companion outside
+  the source commit. Interpretive Governance is the parent normative standard;
   this repository documents the doctrinal foundations. It does not allocate cross-site authority;
   use the distributed authority map for ecosystem-level role arbitration. This citation
   identifies package v1.4.0; CCL and semantic-boundary remain proposed, and SSA-E-R
@@ -41,15 +43,18 @@ keywords:
   - "causal relevance"
 
 preferred-citation:
-  # Bibliographic reference to the doctrinal report, not the root CFF resource type.
+  # Editorial report, distinct from the source dataset identified above.
   type: report
-  title: "SSA-E + A2 + Dual Web doctrine — doctrinal foundations (machine-first)"
+  publisher:
+    name: "Zenodo"
+  title: "SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules"
   authors:
     - family-names: "Dorval"
       given-names: "Gautier"
       orcid: "https://orcid.org/0009-0000-2056-3271"
   year: 2026
-  version: "v1.4.0"
-  url: "https://github.com/GautierDorval/ssa-e-a2-doctrine"
-  repository-code: "https://github.com/GautierDorval/ssa-e-a2-doctrine"
+  date-published: 2026-12-03
+  version: "1.4.0"
+  doi: "10.5281/zenodo.24789241"
+  url: "https://doi.org/10.5281/zenodo.24789241"
   license: "CC-BY-NC-SA-4.0"
